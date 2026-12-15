@@ -4,7 +4,9 @@ A complete, runnable outbound motion built around one buying signal: **a company
 
 It covers the whole loop: why the signal predicts intent (and where it fails), how leads are found, qualified and rejected, the 6-touch multi-channel sequence a rep can run as-is, and the system that runs it weekly at scale.
 
-> **Scenario:** written for *Flowbench*, a stand-in for an AI workflow-automation platform, whose buyer is "the technical operator who gets handed *can we automate this?*" The pipeline itself was designed to run on the vendor's own platform. The companies in the candidate list are real, public job postings from August 2026; no personal contact data is included.
+> **Example scenario:** *Flowbench*, a fictional AI workflow-automation platform whose buyer is "the technical operator who gets handed *can we automate this?*" The pipeline itself is designed to run on the kind of platform it sells. The companies in the candidate list are real, public job postings from August 2026; no personal contact data is included.
+
+> **Why there's one commit:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
 
 ## Read in order
 
